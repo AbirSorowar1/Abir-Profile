@@ -64,7 +64,7 @@ const Contact = () => {
 
   const socialLinks = [
     { icon: <Linkedin size={20} />, link: 'https://www.linkedin.com/in/abirsorowar/', label: 'LinkedIn', color: '#0077b5' },
-    { icon: <Github size={20} />, link: 'https://github.com/AbirSorowar1?tab=repositories', label: 'GitHub', color: '#333' },
+    { icon: <Github size={20} />, link: 'https://github.com/AbirSorowar1', label: 'GitHub', color: '#333' },
     { icon: <Instagram size={20} />, link: 'https://www.instagram.com/abir_pagla/', label: 'Instagram', color: '#E4405F' },
     { icon: <Twitter size={20} />, link: 'https://twitter.com', label: 'Twitter', color: '#1da1f2' }
   ];

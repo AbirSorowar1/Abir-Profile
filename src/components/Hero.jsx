@@ -133,7 +133,7 @@ const Hero = () => {
           >
             {[
               { Icon: Linkedin, link: 'https://linkedin.com/in/shakib-ibna-sorowar-abir-25780a362/', color: '#0077b5', label: 'LinkedIn' },
-              { Icon: Github, link: 'https://github.com/AbirSorowar1?tab=repositories', color: '#333', label: 'GitHub' },
+              { Icon: Github, link: 'https://github.com/AbirSorowar1', color: '#333', label: 'GitHub' },
               { Icon: Mail, link: 'mailto:abirsorowar001@gmail.com', color: '#ea4335', label: 'Email' }
             ].map(({ Icon, link, color, label }, index) => (
               <motion.a

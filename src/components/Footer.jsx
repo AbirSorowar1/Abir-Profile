@@ -20,7 +20,7 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: <Linkedin size={20} />, link: 'https://www.linkedin.com/in/abirsorowar/', label: 'LinkedIn' },
-    { icon: <Github size={20} />, link: 'https://github.com/AbirSorowar1?tab=repositories', label: 'GitHub' },
+    { icon: <Github size={20} />, link: 'https://github.com/AbirSorowar1', label: 'GitHub' },
     { icon: <Instagram size={20} />, link: 'https://www.instagram.com/abir_pagla/', label: 'Instagram' },
     { icon: <Twitter size={20} />, link: 'https://twitter.com', label: 'Twitter' }
   ];
